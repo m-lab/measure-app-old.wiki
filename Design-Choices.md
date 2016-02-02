@@ -11,10 +11,14 @@ Measure App seeks to improve Measurement Lab's ability to offer partners and the
 * Manual Server Selection Across M-Lab's Platform
 * Historical Data Retention with CSV Export
 * Notation of Tests 
-* Scheduled Testing
+* Scheduled Testing, Including Recurrent Testing
 * Display of Important Internet Performance Statistics with Metadata on Collection
 
 ### Next Steps
+
+* Complete code review according to M-Lab's style and development requirements.
+* Allow Measure App to run in single threaded environments where Chrome messaging API is not available.
+* Post build information and offer package.json with application and development dependencies enumerated. 
 
 ## Supported Platforms 
 
@@ -27,10 +31,15 @@ Measure App seeks to improve Measurement Lab's ability to offer partners and the
 
 ## Dependencies
 
+### Development
+* Grunt
+* Node 
+* Cordova 
+
 ### Application 
 * AngularJS
 * Ionic framework 
 * [Network Diagnostic Tool](https://github.com/m-lab/ndt-javascript)
 
-### Platforms
+### Supporting Platforms
 * Transifex
